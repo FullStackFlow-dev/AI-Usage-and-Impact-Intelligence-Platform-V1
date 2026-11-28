@@ -153,4 +153,4 @@ Socle de démarrage V1. Le schéma métier définitif et les règles de transfor
 
 ---
 
-<sub>Conçu et développé par Merphy.</sub>
+<sub>© 2026 - Conçu et développé par Merphy - Mademba (@Merph-dev).</sub>
